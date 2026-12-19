@@ -1358,3 +1358,32 @@ a.talk:hover h3{
 
 /* Counter digits inherit the large stat style, rather than the caption style. */
 .stats strong .counter-value{font:inherit;color:inherit;letter-spacing:inherit;font-variant-numeric:tabular-nums}
+/* GTM case studies and direct-access portfolio cards, in the established visual language. */
+.project-tools{font-size:13px;color:#52635d;margin-top:12px}
+.project-link{display:inline-block;margin-top:8px}
+.project-body{display:flex;flex-direction:column}
+.project-body .project-link{margin-top:auto;align-self:flex-start;padding-top:10px}
+.project-art .flow{max-width:94%;gap:10px}
+.project-art .flow span{font-size:10px;overflow-wrap:anywhere}
+.case-nav{display:flex;justify-content:space-between;align-items:center;min-height:86px;gap:20px}
+.case-nav .brand img{width:42px;max-width:42px;height:auto}
+.case-page{max-width:790px;padding-top:72px}
+.case-page h1{font-size:clamp(38px,5vw,60px);margin-bottom:12px}
+.case-page h2{font-size:clamp(23px,3vw,30px);margin:36px 0 10px;letter-spacing:-.025em}
+.case-page p{margin-bottom:16px}
+.case-byline{font-size:14px;color:#52635d}
+.case-flow{padding:35px 20px 16px;border-radius:14px;margin:28px 0 36px;text-align:center}
+.case-flow .flow{justify-content:center;max-width:100%;margin:0 auto 12px}
+.case-flow p{font-size:12px;margin:0;color:#43544d}
+.case-toolbox{background:#f0f5f2;border:1px solid #dce8e1;border-radius:14px;padding:18px 24px;margin:32px 0}
+.case-toolbox h2{margin:0 0 8px;font-size:20px}
+.case-toolbox p{margin:0}
+.case-page .lead{color:#253e35}
+@media(max-width:540px){.case-nav{min-height:76px;gap:10px}.case-nav .brand{font-size:12px}.case-nav .inline-link{font-size:12px}.case-page{padding-top:38px}.case-flow{padding:22px 9px 14px}.case-flow .flow{gap:6px}.case-flow .flow span{font-size:10px;padding:8px}.project-art .flow{gap:5px}}
+.project-body>p.project-tools{min-height:0;font-size:13px;margin:0 0 14px;line-height:1.55}
+.project-body>p:not(.project-type):not(.project-tools){min-height:0}
+.project-art .flow .flow-center{font-size:14px;flex-shrink:1}
+.project-art .flow span{min-width:0;letter-spacing:.45px;text-align:center}
+.case-flow .flow span{min-width:0;overflow-wrap:anywhere;text-align:center}
+@media(max-width:800px){.header nav.mobile-closed{display:none}#navigation{flex-wrap:wrap;gap:12px;justify-content:center}#navigation a{white-space:normal}.nav-contact{width:auto}.project-art .flow .flow-center{font-size:12px}.project-art .flow span{padding:8px}}
+@media(max-width:540px){.project-art .flow span{padding:7px;font-size:9px}.project-art .flow .flow-center{padding:10px;font-size:12px}.hero h1{font-size:clamp(36px,10vw,43px)}}

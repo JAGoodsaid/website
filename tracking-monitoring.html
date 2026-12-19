@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automated tracking monitoring | Jasmine Goodsaid</title>
+<meta name="description" content="Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.">
+<meta name="author" content="Jasmine Goodsaid">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="apple-mobile-web-app-title" content="JAG">
+<meta name="theme-color" content="#1B8F74">
+<link rel="icon" href="assets/JG.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/Logo.png">
+<link rel="canonical" href="https://www.jagoodsaid.com/tracking-monitoring.html">
+<meta property="og:url" content="https://www.jagoodsaid.com/tracking-monitoring.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Jasmine Goodsaid">
+<meta property="og:title" content="Automated tracking monitoring | Jasmine Goodsaid">
+<meta property="og:description" content="Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.">
+<meta property="og:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasmine Goodsaid | GTM Engineering, Revenue Systems &amp; Applied AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Automated tracking monitoring | Jasmine Goodsaid">
+<meta name="twitter:description" content="Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.">
+<meta name="twitter:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta name="twitter:image:alt" content="Jasmine Goodsaid | GTM Engineering, Revenue Systems &amp; Applied AI">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jagoodsaid.com/#site",
+      "name": "Jasmine Goodsaid",
+      "url": "https://www.jagoodsaid.com/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.jagoodsaid.com/#jasmine",
+      "name": "Jasmine Goodsaid",
+      "alternateName": "Jasmine A. Goodsaid",
+      "description": "Jasmine Goodsaid is a marketing engineer and reporting and operations manager who builds B2B go-to-market systems, AI-assisted workflows, CRM integrations, monitoring and measurement.",
+      "jobTitle": "Reporting & Operations Manager",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Dealers United"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/jasminegoodsaid/"
+      ],
+      "knowsAbout": [
+        "GTM engineering",
+        "Revenue operations",
+        "LLM workflow automation",
+        "CRM integration",
+        "Lead routing",
+        "API integrations",
+        "AI-assisted evaluation",
+        "Data quality monitoring",
+        "Sales attribution",
+        "SQL and BigQuery"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.jagoodsaid.com/tracking-monitoring.html#page",
+      "url": "https://www.jagoodsaid.com/tracking-monitoring.html",
+      "name": "Automated tracking monitoring | Jasmine Goodsaid",
+      "description": "Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.",
+      "isPartOf": {
+        "@id": "https://www.jagoodsaid.com/#site"
+      },
+      "mainEntity": {
+        "@id": "https://www.jagoodsaid.com/tracking-monitoring.html#study"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jagoodsaid.com/tracking-monitoring.html#study",
+      "name": "Automated tracking monitoring",
+      "description": "Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.",
+      "author": {
+        "@id": "https://www.jagoodsaid.com/#jasmine"
+      },
+      "url": "https://www.jagoodsaid.com/tracking-monitoring.html"
+    }
+  ]
+}</script>
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container case-nav"><a class="brand" href="./index.html"><img src="assets/JG.png" alt=""> Jasmine Goodsaid</a><a class="inline-link" href="./index.html#work">← Selected work</a></div></header>
+<main id="main" class="section container case-page"><article>
+<p class="eyebrow">AI-ASSISTED MONITORING & DATA QUALITY</p><h1>Automated tracking monitoring</h1><p class="case-byline">By Jasmine Goodsaid · Professional experience</p><p class="lead">Built a shared daily monitoring system that detects missing tracking tags, reduces silent measurement failures, and gives account teams a path to resolution.</p>
+<div class="case-flow art-mint"><div class="flow"><span>ACTIVE CLIENTS</span><i>→</i><span class="flow-center">Browser<br>checks</span><i>→</i><span>ALERT QUEUE</span></div><p>Conceptual workflow · no private records shown</p></div>
+<h2>The problem</h2><p>Client website redesigns and vendor changes could remove tracking tags without anyone noticing until reporting broke. A manually maintained checklist could not reliably keep pace with a changing client portfolio.</p><h2>Architecture</h2><p>Each morning, the system derives the eligible client roster from the internal platform and live CRM records, matches it to tracking IDs, and checks each website. A shared dashboard shows status and open alerts. Missing IDs are explicitly flagged rather than inferred.</p><h2>Validate before alerting</h2><p>An early checker reported that 72% of sites had missing tags. I segmented the results by website provider and found that JavaScript-loaded tags were likely being missed. I introduced an unverified state, added a second tracking signal, and used a Docker-based headless browser that renders JavaScript.</p><h2>Design for the operator</h2><p>I built a resolution flow, editable tracking IDs and statuses, recurring alerts when a problem returns, and safeguards so a failed scan does not overwrite the last known result. The dashboard refreshes daily and is shared across the organization.</p><h2>Why this matters</h2><p>The process moves account teams from waiting for a complaint to proactively investigating a detected issue. It also illustrates a principle relevant to AI observability: distinguish failure from uncertainty, validate signals, and make monitoring actionable. This is web-tracking observability, not a dedicated production AI-agent monitoring platform.</p>
+<div class="case-toolbox"><h2>Tools &amp; approach</h2><p>Claude Artifacts &amp; skills · Docker · headless browser · HubSpot · Google Tag Manager</p></div>
+<a class="inline-link" href="./index.html#work">← Explore more projects</a>
+</article></main><footer><div class="container footer-inner"><a class="brand" href="./index.html"><img src="assets/JG.png" alt=""> Jasmine Goodsaid</a><p>Portfolio</p></div></footer></body></html>

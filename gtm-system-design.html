@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal-driven outbound system design | Jasmine Goodsaid</title>
+<meta name="description" content="A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.">
+<meta name="author" content="Jasmine Goodsaid">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="apple-mobile-web-app-title" content="JAG">
+<meta name="theme-color" content="#1B8F74">
+<link rel="icon" href="assets/JG.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/Logo.png">
+<link rel="canonical" href="https://www.jagoodsaid.com/gtm-system-design.html">
+<meta property="og:url" content="https://www.jagoodsaid.com/gtm-system-design.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Jasmine Goodsaid">
+<meta property="og:title" content="Signal-driven outbound system design | Jasmine Goodsaid">
+<meta property="og:description" content="A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.">
+<meta property="og:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jasmine Goodsaid | GTM Engineering, Revenue Systems &amp; Applied AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Signal-driven outbound system design | Jasmine Goodsaid">
+<meta name="twitter:description" content="A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.">
+<meta name="twitter:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta name="twitter:image:alt" content="Jasmine Goodsaid | GTM Engineering, Revenue Systems &amp; Applied AI">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jagoodsaid.com/#site",
+      "name": "Jasmine Goodsaid",
+      "url": "https://www.jagoodsaid.com/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.jagoodsaid.com/#jasmine",
+      "name": "Jasmine Goodsaid",
+      "alternateName": "Jasmine A. Goodsaid",
+      "description": "Jasmine Goodsaid is a marketing engineer and reporting and operations manager who builds B2B go-to-market systems, AI-assisted workflows, CRM integrations, monitoring and measurement.",
+      "jobTitle": "Reporting & Operations Manager",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Dealers United"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/jasminegoodsaid/"
+      ],
+      "knowsAbout": [
+        "GTM engineering",
+        "Revenue operations",
+        "LLM workflow automation",
+        "CRM integration",
+        "Lead routing",
+        "API integrations",
+        "AI-assisted evaluation",
+        "Data quality monitoring",
+        "Sales attribution",
+        "SQL and BigQuery"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.jagoodsaid.com/gtm-system-design.html#page",
+      "url": "https://www.jagoodsaid.com/gtm-system-design.html",
+      "name": "Signal-driven outbound system design | Jasmine Goodsaid",
+      "description": "A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.",
+      "isPartOf": {
+        "@id": "https://www.jagoodsaid.com/#site"
+      },
+      "mainEntity": {
+        "@id": "https://www.jagoodsaid.com/gtm-system-design.html#study"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jagoodsaid.com/gtm-system-design.html#study",
+      "name": "Signal-driven outbound system design",
+      "description": "A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.",
+      "author": {
+        "@id": "https://www.jagoodsaid.com/#jasmine"
+      },
+      "url": "https://www.jagoodsaid.com/gtm-system-design.html"
+    }
+  ]
+}</script>
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container case-nav"><a class="brand" href="./index.html"><img src="assets/JG.png" alt=""> Jasmine Goodsaid</a><a class="inline-link" href="./index.html#work">← Selected work</a></div></header>
+<main id="main" class="section container case-page"><article>
+<p class="eyebrow">PROPOSED ARCHITECTURE · NOT A DEPLOYED PROJECT</p><h1>Signal-driven outbound system design</h1><p class="case-byline">By Jasmine Goodsaid · Design exercise</p><p class="lead">A practical design exercise for targeting accounts, enriching records, scoring fit, drafting outreach and measuring pipeline outcomes.</p>
+<div class="case-flow art-lilac"><div class="flow"><span>SIGNALS</span><i>→</i><span class="flow-center">Qualify +<br>review</span><i>→</i><span>CRM</span></div><p>Conceptual workflow · no private records shown</p></div>
+<h2>The problem</h2><p>For an AI infrastructure company, a useful GTM workflow should help identify accounts where conversational agents are being developed or deployed, without sacrificing data quality or relevance.</p><h2>1. Collect and qualify signals</h2><p>Start with a narrowly defined ICP and lawful public or licensed sources. Capture evidence such as agent-related product documentation, relevant hiring or public engineering updates. Store account, domain, source URL, timestamp and confidence; deduplicate by normalized domain.</p><h2>2. Enrich and prioritize</h2><p>Use an approved enrichment source to fill missing company and contact fields. Score fit separately from intent and preserve source provenance. Route unsupported or ambiguous results to manual review instead of asserting facts.</p><h2>3. Orchestrate and evaluate</h2><p>Use workflow automation to generate a draft from evidence, evaluate it against a rubric (accuracy, specificity, relevance, tone), and require human approval. Respect opt-outs and sending limits; sync status and next action to the CRM. Log errors and track missing fields and duplicate rates.</p><h2>4. Measure and iterate</h2><p>Instrument accepted leads, positive replies, qualified meetings, opportunities and pipeline created, alongside time per qualified account and false-positive rate. Compare against a baseline and refine signal weights or messaging only after reviewing results. This is a design proposal, not a deployed system or a claim of measured pipeline impact.</p>
+<div class="case-toolbox"><h2>Tools &amp; approach</h2><p>Proposed: APIs · SQL · CRM · n8n or Zapier · LLMs · enrichment services</p></div>
+<a class="inline-link" href="./index.html#work">← Explore more projects</a>
+</article></main><footer><div class="container footer-inner"><a class="brand" href="./index.html"><img src="assets/JG.png" alt=""> Jasmine Goodsaid</a><p>Portfolio</p></div></footer></body></html>
