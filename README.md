@@ -11,3 +11,8 @@ This is a clean deployment copy. Unlinked original MOV files and the client onbo
 
 ## Maintenance
 Edit HTML or CSS directly. To regenerate canonical metadata after moving domains: python3 configure-seo.py https://www.example.com/. Update project metadata in that utility when editing case pages. Review external links and contact information before upload.
+
+## Field Notes blog (weekly)
+Posts live in `posts/` as Markdown (`YYYY-MM-DD-slug.md` with title, date, description and tags front matter). Run `python3 build-blog.py` to regenerate `blog/` (post pages, index, RSS feed), the homepage "Writing" cards and the blog URLs in `sitemap.xml`, then commit and upload as usual.
+
+Posts dated in the future stay queued and are not published until you rebuild on or after their date, so you can write several weeks ahead and rebuild weekly. `python3 build-blog.py --preview` builds queued posts for local review only; run the normal build again before deploying. If you run `configure-seo.py`, run `build-blog.py` afterwards.

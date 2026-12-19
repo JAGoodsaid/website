@@ -1387,3 +1387,38 @@ a.talk:hover h3{
 .case-flow .flow span{min-width:0;overflow-wrap:anywhere;text-align:center}
 @media(max-width:800px){.header nav.mobile-closed{display:none}#navigation{flex-wrap:wrap;gap:12px;justify-content:center}#navigation a{white-space:normal}.nav-contact{width:auto}.project-art .flow .flow-center{font-size:12px}.project-art .flow span{padding:8px}}
 @media(max-width:540px){.project-art .flow span{padding:7px;font-size:9px}.project-art .flow .flow-center{padding:10px;font-size:12px}.hero h1{font-size:clamp(36px,10vw,43px)}}
+
+/* ---------- Field Notes blog ---------- */
+.writing{padding-top:40px}
+.post-list{display:grid;gap:22px;margin-bottom:30px}
+.post-list-home{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.post-card{border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;background:white;transition:box-shadow .2s,transform .2s}
+.post-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.post-card h3{font-size:21px;margin-bottom:8px}
+.post-card h3 a:hover{color:var(--purple)}
+.post-card>p{margin-bottom:12px}
+.post-meta{font-size:13px;color:#52635d;margin-bottom:6px!important;letter-spacing:.02em}
+.post-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 14px}
+.post-tags li{font-size:12px;font-weight:600;color:var(--purple);background:#eaf5f1;border-radius:999px;padding:3px 11px;line-height:1.6}
+.blog-index{max-width:900px;padding-top:72px}
+.blog-hero{margin-bottom:44px}
+.blog-hero h1{font-size:clamp(38px,5.5vw,62px);margin-bottom:18px}
+.blog-hero .lead{max-width:680px}
+.blog-subscribe{margin-bottom:6px}
+.blog-topics{font-size:14px;color:#52635d}
+.post-page .post-body{font-size:17px}
+.post-body h2{font-size:clamp(23px,3vw,29px)}
+.post-body h3{font-size:20px;margin:28px 0 8px}
+.post-body ul,.post-body ol{padding-left:24px;margin:0 0 18px}
+.post-body li{margin-bottom:8px}
+.post-body blockquote{margin:26px 0;padding:6px 0 6px 22px;border-left:4px solid var(--orange)}
+.post-body blockquote p{font-size:19px;color:var(--ink);margin:0}
+.post-body code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.post-body hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+.post-body strong{color:var(--ink)}
+.post-page .post-tags{margin-top:28px}
+.post-pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
+.post-pager a{display:block;color:var(--ink);font-weight:600;line-height:1.4}
+.post-pager a span{display:block;font-size:12px;font-weight:500;color:var(--purple);margin-bottom:4px;letter-spacing:.04em}
+.post-pager .next{text-align:right}
+@media(max-width:540px){.post-card{padding:20px}.blog-index{padding-top:38px}.post-pager{grid-template-columns:1fr}.post-pager .next{text-align:left}}

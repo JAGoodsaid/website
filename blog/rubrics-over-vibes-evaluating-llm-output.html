@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubrics over vibes: how I evaluate LLM output in revenue workflows | Jasmine Goodsaid</title>
+<meta name="description" content="An AI summary that sounds good isn&#x27;t the same as one that&#x27;s useful. Here is the rubric-first approach I used to turn sales meeting transcripts into consistent scores leadership could trust.">
+<meta name="author" content="Jasmine Goodsaid">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1B8F74">
+<link rel="icon" href="../assets/JG.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="../assets/Logo.png">
+<link rel="canonical" href="https://www.jagoodsaid.com/blog/rubrics-over-vibes-evaluating-llm-output.html">
+<link rel="alternate" type="application/rss+xml" title="Field Notes by Jasmine Goodsaid" href="https://www.jagoodsaid.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Jasmine Goodsaid">
+<meta property="og:title" content="Rubrics over vibes: how I evaluate LLM output in revenue workflows | Jasmine Goodsaid">
+<meta property="og:description" content="An AI summary that sounds good isn&#x27;t the same as one that&#x27;s useful. Here is the rubric-first approach I used to turn sales meeting transcripts into consistent scores leadership could trust.">
+<meta property="og:url" content="https://www.jagoodsaid.com/blog/rubrics-over-vibes-evaluating-llm-output.html">
+<meta property="og:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rubrics over vibes: how I evaluate LLM output in revenue workflows | Jasmine Goodsaid">
+<meta name="twitter:description" content="An AI summary that sounds good isn&#x27;t the same as one that&#x27;s useful. Here is the rubric-first approach I used to turn sales meeting transcripts into consistent scores leadership could trust.">
+<meta name="twitter:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.jagoodsaid.com/#jasmine", "name": "Jasmine Goodsaid", "sameAs": ["https://www.linkedin.com/in/jasminegoodsaid/"]}, {"@type": "BlogPosting", "@id": "https://www.jagoodsaid.com/blog/rubrics-over-vibes-evaluating-llm-output.html#post", "headline": "Rubrics over vibes: how I evaluate LLM output in revenue workflows", "description": "An AI summary that sounds good isn't the same as one that's useful. Here is the rubric-first approach I used to turn sales meeting transcripts into consistent scores leadership could trust.", "datePublished": "2026-12-19", "author": {"@id": "https://www.jagoodsaid.com/#jasmine"}, "url": "https://www.jagoodsaid.com/blog/rubrics-over-vibes-evaluating-llm-output.html", "keywords": "Applied AI, LLM Evaluation", "isPartOf": {"@type": "Blog", "name": "Field Notes", "url": "https://www.jagoodsaid.com/blog/"}}]}</script>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container case-nav"><a class="brand" href="../index.html"><img src="../assets/JG.png" alt=""> Jasmine Goodsaid</a><a class="inline-link" href="index.html">← All posts</a></div></header>
+<main id="main" class="section container case-page post-page"><article>
+<p class="eyebrow">FIELD NOTES · APPLIED AI · LLM EVALUATION</p><h1>Rubrics over vibes: how I evaluate LLM output in revenue workflows</h1><p class="case-byline">By Jasmine Goodsaid · <time datetime="2026-12-19">Dec 19, 2026</time> · 3 min read</p><p class="lead">An AI summary that sounds good isn&#x27;t the same as one that&#x27;s useful. Here is the rubric-first approach I used to turn sales meeting transcripts into consistent scores leadership could trust.</p>
+<div class="post-body">
+<p>The fastest way to lose trust in an AI workflow is to let it produce output nobody can check. It reads well, it sounds confident, and two weeks later someone notices it rated a terrible meeting as "strong rapport, clear next steps."</p>
+<p>I ran into this while building an automation that evaluates qualifying sales meetings. Here is what I learned about making LLM output dependable enough for leadership to use.</p>
+<h2>The workflow</h2>
+<p>The pipeline itself is simple. When a qualifying meeting happens, the automation fetches the Zoom transcript from Google Drive, runs it through a prompt and a scoring rubric, formats the assessment and emails it to executive leadership. The orchestration runs through Zapier and n8n, with OpenAI doing the evaluation and HubSpot and meeting-title rules deciding which meetings qualify.</p>
+<p>The hard part was never the plumbing. It was deciding what the model should actually judge.</p>
+<h2>Why "summarize this call" fails</h2>
+<p>My first instinct, like most people's, was to ask for a summary with some feedback. The results were fluent and almost useless:</p>
+<ul><li>Every meeting sounded roughly the same.</li><li>Feedback was generic ("consider asking more discovery questions").</li><li>Two runs on the same transcript could disagree.</li><li>Leadership had no way to compare one rep or one week to another.</li></ul>
+<p>An unstructured summary is a vibe. You can't trend a vibe, and you can't coach against one.</p>
+<h2>Start from the KPI, not the prompt</h2>
+<p>What fixed it was working backwards from what leadership needed to decide. Instead of "how did the call go," the rubric asks a set of specific questions tied to the KPIs the team already cared about. Each criterion gets:</p>
+<ol><li><strong>A plain-language definition.</strong> What does this criterion mean in our sales motion, not in general?</li><li><strong>A scale with anchors.</strong> What does a low, middle and high score look like? Anchors keep the model (and humans) consistent.</li><li><strong>Required evidence.</strong> The model has to point to what in the transcript supports the score. If it can't find evidence, that is itself a finding.</li><li><strong>A defined output format.</strong> The same fields, in the same order, every time, so results can be compared and formatted automatically.</li></ol>
+<p>Once the rubric existed, the prompt nearly wrote itself. The model's job shrank from "be insightful" to "apply these criteria and show your evidence," which is a job LLMs do far more reliably.</p>
+<h2>Design for the reader, not the model</h2>
+<p>The output goes to busy executives, so I made a few choices on their behalf:</p>
+<ul><li><strong>Scores first, narrative second.</strong> A reader should get the picture in ten seconds and dig in only if something stands out.</li><li><strong>Specific, actionable feedback.</strong> Each note ties back to a criterion, so coaching conversations start from the same definitions.</li><li><strong>Assessment, not verdict.</strong> The output is a standardized input for a human conversation. It is never an autonomous performance decision, and I'm explicit about that in how it's framed.</li></ul>
+<p>That last point matters more than any prompt trick. AI evaluation of people's work should support judgment, not replace it.</p>
+<h2>How I check the evaluator</h2>
+<p>A rubric doesn't guarantee accuracy, so the evaluator needs evaluating too. My checklist:</p>
+<ul><li><strong>Spot-check against my own read.</strong> Score a handful of transcripts myself, then compare. Big disagreements usually mean a criterion is poorly defined, not that the model is broken.</li><li><strong>Watch for score drift.</strong> If everything starts clustering at the top of the scale, the anchors are too loose.</li><li><strong>Test the edges.</strong> Short meetings, meetings with mostly small talk, meetings that weren't really sales calls. The workflow should handle them gracefully, which is why meeting-title conditions filter what enters the pipeline at all.</li><li><strong>Revise in one place.</strong> Because criteria live in the rubric rather than scattered across the prompt, fixing a definition fixes it everywhere.</li></ul>
+<h2>Where this pattern goes next</h2>
+<p>The same structure applies well beyond meeting reviews. Any time an LLM is judging something (a support chat, an AI agent's transcript, an outbound email draft, a lead's fit) the recipe holds: capture the interaction, score it against explicit criteria with evidence, and surface exceptions for a human to investigate.</p>
+<p>That's also how I think about AI agent quality more broadly. The teams that do well with AI won't be the ones with the cleverest prompts. They'll be the ones who wrote down what "good" means first.</p>
+<p>Next week: what an early monitoring tool that flagged 72% of websites as broken taught me about the difference between failure and uncertainty.</p>
+</div>
+<ul class="post-tags" aria-label="Topics"><li>Applied AI</li><li>LLM Evaluation</li></ul>
+<aside class="case-toolbox post-cta"><h2>Building something similar?</h2><p>I write about the systems I build every week. If you are hiring for GTM engineering, revenue systems or applied AI, <a class="inline-link" href="https://www.linkedin.com/in/jasminegoodsaid/" target="_blank" rel="noopener noreferrer">let’s connect on LinkedIn</a> or <a class="inline-link" href="mailto:jagoodsaid@gmail.com">email me</a>.</p></aside>
+<nav class="post-pager" aria-label="More posts"><a href="what-a-gtm-engineer-actually-does.html"><span>← Previous</span>What a GTM engineer actually does</a><span></span></nav>
+</article></main>
+<footer><div class="container footer-inner"><a class="brand" href="../index.html"><img src="../assets/JG.png" alt=""><span>Jasmine Goodsaid</span></a><p>© 2026 Jasmine A. Goodsaid · <a class="inline-link" href="feed.xml">RSS</a></p></div></footer>
+</body></html>

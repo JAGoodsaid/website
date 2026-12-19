@@ -34,6 +34,8 @@ for i,f in enumerate(pages):
 robots='User-agent: *\nAllow: /\n'
 if base:
  tree=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+ blog=root/'blog'
+ if blog.is_dir(): urls+=[base+'blog/']+[base+'blog/'+f.name for f in sorted(blog.glob('*.html')) if f.name!='index.html']
  for address in urls: ET.SubElement(ET.SubElement(tree,'url'),'loc').text=address
  ET.indent(tree); ET.ElementTree(tree).write(root/'sitemap.xml',encoding='utf-8',xml_declaration=True)
  robots+='\nSitemap: '+base+'sitemap.xml\n'
