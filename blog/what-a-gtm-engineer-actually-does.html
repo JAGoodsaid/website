@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a GTM engineer actually does | Jasmine Goodsaid</title>
+<meta name="description" content="The title is new, but the work isn&#x27;t. Here is how I define GTM engineering, the four jobs it really covers, and why operators make good ones.">
+<meta name="author" content="Jasmine Goodsaid">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1B8F74">
+<link rel="icon" href="../assets/JG.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="../assets/Logo.png">
+<link rel="canonical" href="https://www.jagoodsaid.com/blog/what-a-gtm-engineer-actually-does.html">
+<link rel="alternate" type="application/rss+xml" title="Field Notes by Jasmine Goodsaid" href="https://www.jagoodsaid.com/blog/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Jasmine Goodsaid">
+<meta property="og:title" content="What a GTM engineer actually does | Jasmine Goodsaid">
+<meta property="og:description" content="The title is new, but the work isn&#x27;t. Here is how I define GTM engineering, the four jobs it really covers, and why operators make good ones.">
+<meta property="og:url" content="https://www.jagoodsaid.com/blog/what-a-gtm-engineer-actually-does.html">
+<meta property="og:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What a GTM engineer actually does | Jasmine Goodsaid">
+<meta name="twitter:description" content="The title is new, but the work isn&#x27;t. Here is how I define GTM engineering, the four jobs it really covers, and why operators make good ones.">
+<meta name="twitter:image" content="https://www.jagoodsaid.com/assets/portfolio-preview.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.jagoodsaid.com/#jasmine", "name": "Jasmine Goodsaid", "sameAs": ["https://www.linkedin.com/in/jasminegoodsaid/"]}, {"@type": "BlogPosting", "@id": "https://www.jagoodsaid.com/blog/what-a-gtm-engineer-actually-does.html#post", "headline": "What a GTM engineer actually does", "description": "The title is new, but the work isn't. Here is how I define GTM engineering, the four jobs it really covers, and why operators make good ones.", "datePublished": "2026-12-19", "author": {"@id": "https://www.jagoodsaid.com/#jasmine"}, "url": "https://www.jagoodsaid.com/blog/what-a-gtm-engineer-actually-does.html", "keywords": "GTM Engineering, Revenue Operations", "isPartOf": {"@type": "Blog", "name": "Field Notes", "url": "https://www.jagoodsaid.com/blog/"}}]}</script>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="container case-nav"><a class="brand" href="../index.html"><img src="../assets/JG.png" alt=""> Jasmine Goodsaid</a><a class="inline-link" href="index.html">← All posts</a></div></header>
+<main id="main" class="section container case-page post-page"><article>
+<p class="eyebrow">FIELD NOTES · GTM ENGINEERING · REVENUE OPERATIONS</p><h1>What a GTM engineer actually does</h1><p class="case-byline">By Jasmine Goodsaid · <time datetime="2026-12-19">Dec 19, 2026</time> · 4 min read</p><p class="lead">The title is new, but the work isn&#x27;t. Here is how I define GTM engineering, the four jobs it really covers, and why operators make good ones.</p>
+<div class="post-body">
+<p>Welcome to Field Notes. Every week I'll write about the systems I build and the decisions behind them: AI workflows, CRM plumbing, evaluation, monitoring and measurement. I'm starting with the question I get most often when I describe my work: <em>so what does a GTM engineer actually do?</em></p>
+<h2>The short version</h2>
+<p>A GTM engineer builds and maintains the systems that move a buyer from first signal to closed revenue, and then makes those systems measurable. The "engineer" part matters: the job is not just choosing tools, it's connecting them with code, APIs and automation, and owning what happens when they break.</p>
+<p>The title has become popular quickly, partly because AI made a lot of go-to-market work programmable. But the work existed long before the label. For most of my career I was doing it under titles like Technical Lead and Reporting &amp; Operations Manager.</p>
+<h2>The four jobs inside the role</h2>
+<p>When I look back at what I've built, it sorts into four jobs.</p>
+<h3>1. Capture and connect signals</h3>
+<p>Every GTM motion starts with a signal: a form fill, an ad lead, a website event, a hiring post, a product action. The first job is getting those signals into the right system, cleanly. At Dealer OMG that meant automating Facebook lead delivery into dealership CRMs, building HubSpot workflows to route website leads, and configuring Meta Conversions API and Google Tag Manager events so the data was trustworthy in the first place.</p>
+<p>None of that is glamorous. All of it is load-bearing. If routing breaks, a sales team is calling leads hours late, or never.</p>
+<h3>2. Automate the manual step</h3>
+<p>The second job is finding the repeated human step and removing it. My current examples include an Apps Script integration that pulls advertising, streaming and email data into one place, and a Claude-powered onboarding task list that reads from HubSpot and writes status changes back so nobody keeps two records in sync by hand.</p>
+<p>The test I use: if a smart person does the same copy-paste-check routine every week, that routine is a system waiting to be built.</p>
+<h3>3. Add judgment with AI, carefully</h3>
+<p>The newest job is using LLMs for tasks that used to need a human reader: scoring a sales conversation against a rubric, matching messy sold records to analytics events, drafting campaign copy within brand rules. This is where GTM engineering has changed the most in the last two years.</p>
+<p>The key word is <em>carefully</em>. An LLM that produces a confident wrong answer inside a revenue workflow is worse than no automation, because people trust it. I'll write a whole post on evaluation next, but the short rule is: define what "good" means before you automate it.</p>
+<h3>4. Measure and keep it honest</h3>
+<p>The last job is proving the system works and noticing when it stops working. That covers attribution (which sources actually led to sales?), monitoring (did a site redesign just delete our tracking tags?), and plain old reporting that leadership can trust.</p>
+<p>This is the job most often skipped, and the one that separates a demo from infrastructure.</p>
+<h2>Why operators make good GTM engineers</h2>
+<p>I came to this from marketing and operations, not a computer science program. I've managed ad accounts, sat in on client calls, pitched products at conferences and supported launches. That turns out to be an advantage. I know what a sales rep does when a lead shows up with a bad phone number, and I know which report a client actually opens.</p>
+<p>Good GTM engineering is less about the cleverest architecture and more about understanding the handoffs between marketing, sales, success and the data team, then making those handoffs reliable. You can learn the APIs. It's harder to learn where the friction lives without having felt it.</p>
+<h2>What a good GTM engineer asks first</h2>
+<p>Before building anything, I try to answer five questions:</p>
+<ol><li>What is the business outcome, in one sentence?</li><li>Where does the signal come from, and how will we know if it's wrong?</li><li>Who acts on the output, and in which tool?</li><li>What should happen when the automation fails or isn't sure?</li><li>How will we measure whether this was worth building?</li></ol>
+<p>If I can't answer the fourth question, I'm not ready to build. Most of the systems I'm proudest of have an explicit "I don't know" path.</p>
+<h2>What's coming in Field Notes</h2>
+<p>Over the next few weeks I'll go deeper on each of those jobs: how I evaluate LLM output with rubrics, what an early monitoring tool that flagged 72% of sites taught me about false alarms, why attribution is a matching problem before it's a modeling problem, and what product management looks like from the operator's seat.</p>
+<p>If you're building or hiring for this kind of work, I'd love to compare notes.</p>
+</div>
+<ul class="post-tags" aria-label="Topics"><li>GTM Engineering</li><li>Revenue Operations</li></ul>
+<aside class="case-toolbox post-cta"><h2>Building something similar?</h2><p>I write about the systems I build every week. If you are hiring for GTM engineering, revenue systems or applied AI, <a class="inline-link" href="https://www.linkedin.com/in/jasminegoodsaid/" target="_blank" rel="noopener noreferrer">let’s connect on LinkedIn</a> or <a class="inline-link" href="mailto:jagoodsaid@gmail.com">email me</a>.</p></aside>
+<nav class="post-pager" aria-label="More posts"><span></span><a class="next" href="rubrics-over-vibes-evaluating-llm-output.html"><span>Next →</span>Rubrics over vibes: how I evaluate LLM output in revenue workflows</a></nav>
+</article></main>
+<footer><div class="container footer-inner"><a class="brand" href="../index.html"><img src="../assets/JG.png" alt=""><span>Jasmine Goodsaid</span></a><p>© 2026 Jasmine A. Goodsaid · <a class="inline-link" href="feed.xml">RSS</a></p></div></footer>
+</body></html>
